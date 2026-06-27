@@ -37,9 +37,9 @@ cd ariel
 ```bash
 uv sync
 ```
-4. Run an example, in this case, brain evolution (aka learning) using:
+4. Run the following file for training:
 ```bash
-uv run examples/re_book/1_brain_evolution.py
+uv run training_code_spider.py
 ```
 
 <!-- ## TODO: Installation
